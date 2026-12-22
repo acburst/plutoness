@@ -561,11 +561,24 @@ ul {
   padding-right: 25px;
 }
 
+.square-image {
+  width: 275px;
+  height: 275px;
+  margin-top: 30px;
+}
+
+.square-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .logo {
-  width: 100px;
+  width: 400px;
 }
 .logo img {
-  width: 100px;
+  width: 400px;
   padding-top: 25px;
   padding-bottom: 40px;
 }
@@ -597,10 +610,27 @@ ul {
 }
 
 .live-content {
-  width: 1500px;
+  width: 800px;
   font-size: 20px;
+  box-sizing: border-box;
 }
 
+.live-content summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.live-content summary::-webkit-details-marker {
+  display: none;
+}
+
+.live-content summary {
+  color: #e0f542;
+}
+
+.live-content summary:hover {
+  color: #ddd;
+}
 .link-list-content {
   width: max-content;
   white-space: nowrap;
@@ -654,9 +684,34 @@ ul {
 }
 
 @media only screen and (max-width: 600px) {
-  .show-on-mobile {
-    display: block;
+  .live-content a {
+    text-decoration: underline;
+    text-decoration-color: #999;
+    text-underline-offset: 3px;
   }
+
+
+@media only screen and (max-width: 600px) {
+  /* Archive label */
+  .live-content details summary {
+    color: #e0f542;
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+    text-underline-offset: 3px;
+  }
+   .link-list-content a {
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+    text-underline-offset: 3px;
+  }
+
+  /* Links inside the archive */
+  .live-content details a {
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+    text-underline-offset: 3px;
+  }
+
 
   /* Style adjustments for viewports that meet the condition */
   .page-body .content {
@@ -745,7 +800,7 @@ ul {
     padding-bottom: 0;
   }
   .logo {
-    max-width: 30%;
+    max-width: 50%;
   }
 
   .modal {

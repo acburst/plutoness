@@ -20,19 +20,37 @@
       color: #fcff5e;
     }
     .right-container,
-    .right-container > .logo,
-    .right-container > .logo > img {
-      width: 400px;
-      height: 400px;
-    }
+  .right-container > .logo,
+  .right-container > .logo > img {
+    width: 200px;
+    height: 200px;
+  }
     @media only screen and (max-width: 600px) {
-      .right-container,
-      .right-container > .logo,
-      .right-container > .logo > img {
-        width: 100%;
-        height: auto;
-      }
-    }
+  .right-container {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .right-container > .logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .right-container > .logo > img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
   </style>
 </head>
 
@@ -52,9 +70,8 @@
   <div class="content" style="justify-content: space-between;">
     <div class="sidebar">
       <div>
-        <li style="color: #fcff5e;">frances chang<li>
+        <li style="color: #fcff5e;">frances chang</li>
         <hr>
-        <p><p>
       </div>
       <a class="mobile-menu-btn" href="#!">
         <svg height="32" width="32" viewBox="0 0 64 64">

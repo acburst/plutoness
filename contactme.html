@@ -22,17 +22,35 @@
   .right-container,
   .right-container > .logo,
   .right-container > .logo > img {
-    width: 400px;
-    height: 400px;
+    width: 200px;
+    height: 200px;
   }
     @media only screen and (max-width: 600px) {
-      .right-container,
-      .right-container > .logo,
-      .right-container > .logo > img {
-        width: 100%;
-        height: auto;
-      }
-    }
+  .right-container {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .right-container > .logo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .right-container > .logo > img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
   </style>
 </head>
 
