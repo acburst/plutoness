@@ -14,7 +14,7 @@
 html {
   color: #000;
   font-family: "Arial", sans-serif;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.4;
 }
 
@@ -65,7 +65,7 @@ hr {
   height: 1px;
   border: 0;
   border-top: 1px solid #ccc;
-  margin: 1em 0;
+  margin: 9px 0;
   padding: 0;
 }
 
@@ -558,6 +558,7 @@ ul {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  padding-right: 25px;
 }
 
 .logo {
@@ -565,6 +566,7 @@ ul {
 }
 .logo img {
   width: 100px;
+  padding-top: 25px;
   padding-bottom: 40px;
 }
 
@@ -591,12 +593,12 @@ ul {
 
 .about-content {
   width: 900px;
-  font-size: 22px;
+  font-size: 20px;
 }
 
 .live-content {
   width: 1500px;
-  font-size: 22px;
+  font-size: 20px;
 }
 
 .link-list-content {
@@ -728,19 +730,22 @@ ul {
   .sidebar .logo {
     position: static;
     color: #fff;
-    margin-left: 0;
-    width: auto;
+    margin: 0 auto;
+    width: 100%;
     max-width: 75%;
-    align-items: center;
+    text-align: center;
     transform: none;
   }
+
   .sidebar .logo img {
     width: auto;
-    display: inline-block;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
     padding-bottom: 0;
   }
   .logo {
-    max-width: 100%;
+    max-width: 30%;
   }
 
   .modal {
