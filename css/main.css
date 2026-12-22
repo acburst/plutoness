@@ -14,7 +14,7 @@
 html {
   color: #000;
   font-family: "Arial", sans-serif;
-  font-size: 22px;
+  font-size: 18px;
   line-height: 1.4;
 }
 
@@ -561,10 +561,10 @@ ul {
 }
 
 .logo {
-  width: 200px;
+  width: 100px;
 }
 .logo img {
-  width: 200px;
+  width: 100px;
   padding-bottom: 40px;
 }
 
